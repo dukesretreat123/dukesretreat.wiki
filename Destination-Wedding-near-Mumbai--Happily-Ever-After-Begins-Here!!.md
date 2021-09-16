@@ -10,6 +10,7 @@ A [destination wedding near Mumbai](https://www.dukesretreat.com/events) doesn
 
 You can combine your wedding with your honeymoon, which will save you thousands in airfare and hotel since you 're already at your destination.If you are on a romantic overdrive and planning a Monsoon Wedding soon, Dukes Retreat is one of the perfect [wedding venues in Lonavala](https://www.dukesretreat.com/recreation)! Tie the knot in style and let the rains do their magic! 
 ![Wedding Venues in Lonavala](https://www.dukesretreat.com/images/spa2.jpg)
+
 Dedicated in providing the best service and offering high-end amenities like Spa Retreat, Swimming Pool, and 72 luxurious rooms, including exclusive suites and 8 cottages, it is one of the [hotels in Khandala](https://www.dukesretreat.com/aboutus). They offer a variety of other services also to keep your guests entertained and pampered like Classic Restaurants, English Style Bar, Large Banquets, Meeting Rooms, Business Centre, Fitness Centre and Kids Play Zone.
 
 With a destination wedding we sum up the importance of the guest experience: _“When all the people are mixing and connecting… when they don’t stop dancing, talking, drinking— you see that and know this is a job very well done.”_
