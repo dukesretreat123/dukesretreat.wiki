@@ -19,7 +19,7 @@ Getting faraway from office stress or simply planning a vacation with friends...
 ***
 _For Budget Enquiry Contact Us:_ **[022-43332000](tel:022-43332000), [+91 7875840400](tel:+917875840400), [+91 7875630300](tel:+917875630300)**
 
-_You can also contact us through Mail: _
+_You can also contact us through Mail:_
 
 **[sales@dukesretreat.com](mailto:sales@dukesretreat.com)**
 
