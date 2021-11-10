@@ -17,11 +17,14 @@ The Lonavala Lake, the Karla Caves, the Bhaja Caves, the Tungarli Lake, the Loha
 
 Getting faraway from office stress or simply planning a vacation with friends... Whatever be the rationale , enjoy the simplest hospitality, only at the [Resort in Lonavala](https://www.dukesretreat.com/experience)- The Duke’s Retreat!
 ***
-_For Budget Enquiry Contact Us:_ **[022-43332000](tel:022-43332000), [+91 7875840400](tel:+91 7875840400), [+91 7875630300](tel:+91 7875630300)**
+_For Budget Enquiry Contact Us:_ **[022-43332000](tel:022-43332000), [+91 7875840400](tel:+917875840400), [+91 7875630300](tel:+917875630300)**
 
 _You can also contact us through Mail: _
+
 **[sales@dukesretreat.com](mailto:sales@dukesretreat.com)**
+
 **[reservations@dukesretreat.com](mailto:reservations@dukesretreat.com)**
+
 **[hotel@dukesretreat.com](mailto:hotel@dukesretreat.com)**
 
 You can directly meet us at  [Old Mumbai - Pune Hwy, Khandala, Lonavla, Maharashtra ](https://www.google.com/maps/place/The+Dukes+Retreat/@18.7605699,73.3754586,14z/data=!4m8!3m7!1s0x0:0xc12feeff371de9ea!5m2!4m1!1i2!8m2!3d18.7612812!4d73.3706953?hl=en)
